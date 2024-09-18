@@ -24,7 +24,7 @@ Have you finished another day of surveying? That's amazing! To upload your surve
 
 ![image](https://github.com/user-attachments/assets/51b4c19f-76ba-4038-b008-c5374270a643)
 
-**7**. This will bring you to a page where you can Open a Pull Request. It also indicates that _the change you made was written to a new branch ..._, indicating that this was not done on your 'main' branch. Navigate back to the main page by selecting 'Code'. 
+**7**. This will bring you to a page where you can Open a Pull Request. It also indicates that _the change you made was written to a new branch ..._, indicating that this was not done on your 'main' branch. Navigate back to the root of your repository by selecting 'Code'. 
 
 ![image](https://github.com/user-attachments/assets/ada431b1-39a4-42a6-ad42-f4a1895cae74)
 
