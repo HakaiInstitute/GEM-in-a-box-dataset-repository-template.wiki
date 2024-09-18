@@ -44,7 +44,10 @@ Have you finished another day of surveying? That's amazing! To upload your surve
 
 ![image](https://github.com/user-attachments/assets/a24721ec-fa57-478e-a980-e8e72c95da63)
 
-!!! Few things to confirm: 1) check you're in the correct branch, 2) make sure you're in the correct (sub)folder, 3) your files follow the correct naming convention. 
+Few things to confirm: 
+> 1) check you're in the correct branch, 
+> 2) make sure you're in the correct (sub)folder, 
+> 3) your files follow the correct naming convention. 
 
 **12**. Drag files, or choose files, to add them to the repository. Then commit directly to the new branch you created.
 
