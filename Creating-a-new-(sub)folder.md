@@ -4,7 +4,7 @@ Have you finished another day of surveying? That's amazing! To upload your surve
 
 ![image](https://github.com/user-attachments/assets/7caa24fb-7581-4746-b3b6-faac03749165)
 
-**2**. Navigate to the `data` folder, click `Add file` and then `+ Create new file`
+**2**. Navigate to the `data` folder, click `Add file` and then `+ Create new file` in the top right corner.
 
 ![image](https://github.com/user-attachments/assets/c1b7afec-394b-46ed-9171-dfa01ea74907)
 
