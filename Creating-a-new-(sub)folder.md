@@ -36,7 +36,7 @@ Have you finished another day of surveying? That's amazing! To upload your surve
 
 ![image](https://github.com/user-attachments/assets/8643cb7a-5cc7-4b38-8bcc-2582f5a48090)
 
-**10**. When creating the new subfolder (Add file -> + Create new file), you will again have to populate these with a .gitkeep file (e.g., Aquafluor/.gitkeep). These changes can be committed **directly** to the new branch you created. Make sure you add a commit message.
+**10**. When creating the new subfolder (Add file -> + Create new file), you will again have to populate these with a .gitkeep file (e.g., Aquafluor/.gitkeep). Select 'Commit changes...' in the top right corner again. These changes can be committed **directly** to the new branch you created. Make sure you add a commit message.
 
 ![image](https://github.com/user-attachments/assets/d0a6a619-a1a1-4cca-9d56-4ab20c5981bb)
 
