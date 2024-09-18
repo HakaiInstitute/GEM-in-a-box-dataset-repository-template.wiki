@@ -26,7 +26,7 @@ Have you finished another day of surveying? That's amazing! To upload your surve
 
 [insert picture]
 
-8. Navigate to your newly created subfolder (date/{survey_date}). You'll notice that this folder is still empty, except for the .gitkeep file. Next, **you will have to create each folder in a separate commit!**. To create the folder, you will again have to populate these with a .gitkeep file. Each file can be committed to the new branch you created.
+8. Navigate to your newly created subfolder (e.g., `data/2025-02-19`). You'll notice that this folder is still empty, except for the .gitkeep file. Next, **you will have to create each folder for the instrument-specific data in a separate commit!** To create those 3 folders, make sure you are in the correct survey folder. When creating the new subfolder, you will again have to populate these with a .gitkeep file. Each file can be committed to the new branch you created.
 
 [insert picture]
 
